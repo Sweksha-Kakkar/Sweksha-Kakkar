@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="t">
+<title id="t">Hi, I'm Sweksha Kakkar. AI, machine learning and web.</title>
+<defs>
+<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="400" spreadMethod="reflect">
+<stop offset="0" stop-color="#5B2BE0"/><stop offset=".5" stop-color="#D12A86"/><stop offset="1" stop-color="#F2643A"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="0 0;-700 0;0 0" dur="14s" repeatCount="indefinite"/>
+</linearGradient>
+<clipPath id="c"><rect width="1200" height="400" rx="22"/></clipPath>
+</defs>
+<style>
+text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif;text-anchor:middle;fill:#fff}
+.s text{font-family:Consolas,Menlo,"DejaVu Sans Mono",monospace;font-weight:700}
+.f{animation:f 5s ease-in-out infinite alternate}
+.w{animation:w 9s linear infinite}.w2{animation-duration:14s;animation-direction:reverse}
+.wave{transform-box:fill-box;transform-origin:70% 80%;animation:h 2.4s ease-in-out infinite}
+@keyframes f{from{transform:translateY(-12px) rotate(-4deg)}to{transform:translateY(14px) rotate(5deg)}}
+@keyframes w{to{transform:translateX(-600px)}}
+@keyframes h{0%,50%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-10deg)}}
+@media (prefers-reduced-motion:reduce){.f,.w,.wave{animation:none}}
+</style>
+<g clip-path="url(#c)">
+<rect width="1200" height="400" fill="url(#g)"/>
+<g class="s">
+<g transform="translate(130 110)"><g class="f"><text font-size="56" fill-opacity=".55">{ }</text></g></g>
+<g transform="translate(1070 120)"><g class="f" style="animation-delay:-2s"><text font-size="54" fill-opacity=".55">&lt;/&gt;</text></g></g>
+<g transform="translate(215 258)"><g class="f" style="animation-delay:-3s"><text font-size="38" fill-opacity=".45">AI</text></g></g>
+<g transform="translate(985 262)"><g class="f" style="animation-delay:-1s"><text font-size="38" fill-opacity=".45">ML</text></g></g>
+</g>
+<g class="wave"><text x="600" y="98" font-size="54">👋</text></g>
+<text x="600" y="186" font-size="82" font-weight="800">Sweksha Kakkar</text>
+<text x="600" y="242" font-size="30" font-weight="600">AI  •  Machine Learning  •  Web</text>
+<g class="w w2"><path fill="#fff" fill-opacity=".16" d="M0 330q150-50 300 0t300 0 300 0 300 0 300 0 300 0V400H0z"/></g>
+<g class="w"><path fill="#fff" fill-opacity=".24" d="M0 358q150 38 300 0t300 0 300 0 300 0 300 0 300 0V400H0z"/></g>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t">
+<title id="t">Thanks for visiting! Let's build something together.</title>
+<defs>
+<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="260" spreadMethod="reflect">
+<stop offset="0" stop-color="#F2643A"/><stop offset=".5" stop-color="#D12A86"/><stop offset="1" stop-color="#5B2BE0"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="0 0;-700 0;0 0" dur="14s" repeatCount="indefinite"/>
+</linearGradient>
+<clipPath id="c"><rect width="1200" height="260" rx="22"/></clipPath>
+</defs>
+<style>
+text{font-family:"Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif;text-anchor:middle;fill:#fff}
+.w{animation:w 10s linear infinite}.r{animation-duration:15s;animation-direction:reverse}
+.t{transform-box:fill-box;transform-origin:center;animation:t 2.6s ease-in-out infinite alternate}
+@keyframes w{to{transform:translateX(-600px)}}
+@keyframes t{from{opacity:.25;transform:scale(.7)}to{opacity:.95;transform:scale(1.15)}}
+@media (prefers-reduced-motion:reduce){.w,.t{animation:none}}
+</style>
+<g clip-path="url(#c)">
+<g fill="url(#g)">
+<g class="w r" fill-opacity=".45"><path d="M0 44q150-44 300 0t300 0 300 0 300 0 300 0 300 0V260H0z"/></g>
+<g class="w"><path d="M0 66q150 40 300 0t300 0 300 0 300 0 300 0 300 0V260H0z"/></g>
+</g>
+<g fill="#fff">
+<path class="t" d="M150 128l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/>
+<path class="t" style="animation-delay:-.9s" d="M268 186l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+<path class="t" style="animation-delay:-1.7s" d="M1050 122l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"/>
+<path class="t" style="animation-delay:-.4s" d="M936 190l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/>
+</g>
+<text x="600" y="166" font-size="46" font-weight="800">Thanks for visiting!</text>
+<text x="600" y="210" font-size="25" font-weight="600">Let's build something together</text>
+</g>
+</svg>
