@@ -36,6 +36,26 @@ jobs:
           cp profile-3d-contrib/profile-season-animate.svg dist/contributions-3d.svg
           cp profile-3d-contrib/profile-night-rainbow.svg dist/contributions-3d-dark.svg
 
+      - name: Draw the stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&hide_rank=true&bg_color=30,5B2BE0,C2257A&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFD166
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
+
+      - name: Draw the languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&hide=jupyter%20notebook&bg_color=30,C2257A,C8481F&title_color=FFFFFF&text_color=FFFFFF
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          core_version: "2.3.1"
+          fail_on_error: "true"
+
       - name: Publish the images to the output branch
         uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
