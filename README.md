@@ -1,4 +1,4 @@
-<img width="100%" alt="Sweksha Kakkar, Computer Science student at VIT Bhopal. A portrait drawn with white lines, put together like a jigsaw puzzle." src="assets/banner.svg" />
+<img width="100%" alt="Sweksha Kakkar, Computer Science student at VIT Bhopal. A portrait drawn with fine white lines." src="assets/banner.svg" />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sweksha-kakkar-b31069360/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-21262D?style=for-the-badge" /></a>
@@ -117,11 +117,6 @@ AI is changing online scams as well as how people build and learn. I want to fin
 <p align="center">
   <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Sweksha-Kakkar&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" />
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sweksha-Kakkar/Sweksha-Kakkar/output/contributions-3d-dark.svg">
-  <img width="100%" alt="3D view of my GitHub contributions" src="https://raw.githubusercontent.com/Sweksha-Kakkar/Sweksha-Kakkar/output/contributions-3d.svg">
-</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sweksha-Kakkar/Sweksha-Kakkar/output/snake-dark.svg">
