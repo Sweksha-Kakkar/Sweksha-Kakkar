@@ -139,4 +139,6 @@ AI is changing online scams as well as how people build and learn. I want to fin
 
 <hr />
 
+<h3 align="center">Read the code. Fix one small thing. Do it again tomorrow.</h3>
+
 <p align="center">Thanks for visiting. Let's connect on <a href="https://www.linkedin.com/in/sweksha-kakkar-b31069360/">LinkedIn</a>.</p>
