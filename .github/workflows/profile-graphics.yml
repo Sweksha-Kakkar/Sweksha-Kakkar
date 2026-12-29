@@ -30,6 +30,16 @@ jobs:
             dist/snake.svg?color_snake=#24292F&color_dots=#EBEDF0,#C9CED4,#8C959F,#57606A,#24292F
             dist/snake-dark.svg?color_snake=#FFFFFF&color_dots=#161B22,#30363D,#6E7681,#B1BAC4,#F0F6FC
 
+      - name: Draw the 3D graph
+        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d.json
+
+      - name: Collect the 3D graph
+        run: cp profile-3d-contrib/contributions-3d.svg profile-3d-contrib/contributions-3d-dark.svg dist/
+
       - name: Draw the open source card
         run: python3 .github/scripts/open_source_card.py "$GITHUB_REPOSITORY_OWNER" dist/open-source.svg
         env:
