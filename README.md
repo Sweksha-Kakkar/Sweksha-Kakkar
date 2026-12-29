@@ -3,8 +3,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=FF8AC0&center=true&vCenter=true&width=640&height=50&lines=CS+student+at+VIT+Bhopal+%F0%9F%8E%93;I+build+AI+and+ML+projects+%F0%9F%A4%96;Python+and+web+developer+%F0%9F%92%BB;Curious+about+AI+and+security+%F0%9F%94%90;70%2B+pull+requests+merged+%F0%9F%9A%80">
-  <img alt="CS student at VIT Bhopal. I build AI and ML projects. Python and web developer. Curious about AI and security. More than 70 pull requests merged." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=C2257A&center=true&vCenter=true&width=640&height=50&lines=CS+student+at+VIT+Bhopal+%F0%9F%8E%93;I+build+AI+and+ML+projects+%F0%9F%A4%96;Python+and+web+developer+%F0%9F%92%BB;Curious+about+AI+and+security+%F0%9F%94%90;70%2B+pull+requests+merged+%F0%9F%9A%80">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=FF8AC0&center=true&vCenter=true&width=640&height=50&lines=CS+student+at+VIT+Bhopal+%F0%9F%8E%93;I+build+AI+and+ML+projects+%F0%9F%A4%96;Python+and+web+developer+%F0%9F%92%BB;Curious+about+AI+and+security+%F0%9F%94%90;Open-source+contributor+%F0%9F%9A%80">
+  <img alt="CS student at VIT Bhopal. I build AI and ML projects. Python and web developer. Curious about AI and security. Open-source contributor." src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=C2257A&center=true&vCenter=true&width=640&height=50&lines=CS+student+at+VIT+Bhopal+%F0%9F%8E%93;I+build+AI+and+ML+projects+%F0%9F%A4%96;Python+and+web+developer+%F0%9F%92%BB;Curious+about+AI+and+security+%F0%9F%94%90;Open-source+contributor+%F0%9F%9A%80">
 </picture>
 
 <a href="https://www.linkedin.com/in/sweksha-kakkar-b31069360/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-5B2BE0?style=for-the-badge" /></a>
@@ -23,7 +23,7 @@
 - 🤖 I built **[TableTalk](https://github.com/Sweksha-Kakkar/Text-To-SQL)**, which answers database questions asked in plain English
 - 🧠 I like learning how AI works from the inside, so I wrote a **[RAG app from scratch](https://github.com/Sweksha-Kakkar/rag-from-scratch)**
 - 🔐 I'm also interested in **security**, especially where it meets AI
-- 🌱 I contribute to open source, with **70+ pull requests merged in 19 projects**, including Meshery, Kiwix, OneBusAway and the Jenkins website
+- 🌱 I contribute to open source, including Meshery, Kiwix, OneBusAway and the Jenkins website
 - 🎨 I also design in **Figma** and **Canva**, and I'm on the design team of the Anterix Club
 
 <br clear="both" />
@@ -67,15 +67,17 @@
 
 ## 🌱 Open source
 
-**70+ pull requests merged across 19 projects.** These are the ones I'm most proud of:
+<a href="https://github.com/search?q=author%3ASweksha-Kakkar+type%3Apr+is%3Amerged+-user%3ASweksha-Kakkar&type=pullrequests"><img width="100%" alt="How many of my pull requests are merged, in how many projects, and the latest ones" src="https://raw.githubusercontent.com/Sweksha-Kakkar/Sweksha-Kakkar/output/open-source.svg" /></a>
 
-| | Project | What I contributed |
+**The ones I'm most proud of:**
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Project | What I contributed |
 |---|---|---|
-| <img width="32" alt="" src="https://github.com/jenkins-infra.png?size=64" /> | **[Jenkins](https://github.com/jenkins-infra/jenkins.io)**<br />Website of the automation server | Repaired outdated changelog links across the docs, 19 blog posts and 4 upgrade guides, so they open the right release notes ([#9903](https://github.com/jenkins-infra/jenkins.io/pull/9903), [#9907](https://github.com/jenkins-infra/jenkins.io/pull/9907)) |
-| <img width="32" alt="" src="https://github.com/kiwix.png?size=64" /> | **[Kiwix](https://github.com/kiwix/kiwix-js)**<br />Offline reader for Wikipedia and more | Fixed links to outside websites in article previews, which used to open a blank page ([#1671](https://github.com/kiwix/kiwix-js/pull/1671)) |
-| <img width="32" alt="" src="https://github.com/OneBusAway.png?size=64" /> | **[OneBusAway](https://github.com/OneBusAway/wayfinder)**<br />Public transport web app | Stopped alerts about a single stop, route or trip from popping up for every rider ([#897](https://github.com/OneBusAway/wayfinder/pull/897)) |
-| <img width="32" alt="" src="https://github.com/meshery.png?size=64" /> | **[Meshery](https://github.com/meshery/meshery.io)**<br />Website of the cloud native manager | 5 merged, including a fix for 404 errors on 38 pages ([#3578](https://github.com/meshery/meshery.io/pull/3578)) and better search and screen reader labels ([#3580](https://github.com/meshery/meshery.io/pull/3580)) |
-| <img width="32" alt="" src="https://github.com/vacanza.png?size=64" /> | **[Holidays](https://github.com/vacanza/holidays)**<br />Python library with 2,000+ stars | 7 merged, updating holiday dates for 7 countries and territories, including China ([#4536](https://github.com/vacanza/holidays/pull/4536)), Ghana ([#4816](https://github.com/vacanza/holidays/pull/4816)) and Azerbaijan ([#4946](https://github.com/vacanza/holidays/pull/4946)) |
+| <img width="32" alt="" src="https://github.com/jenkins-infra.png?size=64" /> | **[Jenkins](https://github.com/jenkins-infra/jenkins.io)**<br />Website of the automation server<br /><img alt="Merged pull requests" src="https://img.shields.io/github/issues-search?query=repo%3Ajenkins-infra%2Fjenkins.io%20author%3ASweksha-Kakkar%20type%3Apr%20is%3Amerged&label=merged&color=8250DF" /> | Repaired outdated changelog links across the docs, 19 blog posts and 4 upgrade guides, so they open the right release notes ([#9903](https://github.com/jenkins-infra/jenkins.io/pull/9903), [#9907](https://github.com/jenkins-infra/jenkins.io/pull/9907)) |
+| <img width="32" alt="" src="https://github.com/kiwix.png?size=64" /> | **[Kiwix](https://github.com/kiwix/kiwix-js)**<br />Offline reader for Wikipedia and more<br /><img alt="Merged pull requests" src="https://img.shields.io/github/issues-search?query=repo%3Akiwix%2Fkiwix-js%20author%3ASweksha-Kakkar%20type%3Apr%20is%3Amerged&label=merged&color=8250DF" /> | Fixed links to outside websites in article previews, which used to open a blank page ([#1671](https://github.com/kiwix/kiwix-js/pull/1671)) |
+| <img width="32" alt="" src="https://github.com/OneBusAway.png?size=64" /> | **[OneBusAway](https://github.com/OneBusAway/wayfinder)**<br />Public transport web app<br /><img alt="Merged pull requests" src="https://img.shields.io/github/issues-search?query=repo%3AOneBusAway%2Fwayfinder%20author%3ASweksha-Kakkar%20type%3Apr%20is%3Amerged&label=merged&color=8250DF" /> | Stopped alerts about a single stop, route or trip from popping up for every rider ([#897](https://github.com/OneBusAway/wayfinder/pull/897)) |
+| <img width="32" alt="" src="https://github.com/meshery.png?size=64" /> | **[Meshery](https://github.com/meshery/meshery.io)**<br />Website of the cloud native manager<br /><img alt="Merged pull requests" src="https://img.shields.io/github/issues-search?query=repo%3Ameshery%2Fmeshery.io%20author%3ASweksha-Kakkar%20type%3Apr%20is%3Amerged&label=merged&color=8250DF" /> | Fixed 404 errors on 38 pages ([#3578](https://github.com/meshery/meshery.io/pull/3578)) and improved the search and screen reader labels ([#3580](https://github.com/meshery/meshery.io/pull/3580)) |
+| <img width="32" alt="" src="https://github.com/vacanza.png?size=64" /> | **[Holidays](https://github.com/vacanza/holidays)**<br />Python library with 2,000+ stars<br /><img alt="Merged pull requests" src="https://img.shields.io/github/issues-search?query=repo%3Avacanza%2Fholidays%20author%3ASweksha-Kakkar%20type%3Apr%20is%3Amerged&label=merged&color=8250DF" /> | Updated official holiday dates for several countries and territories, including China ([#4536](https://github.com/vacanza/holidays/pull/4536)), Ghana ([#4816](https://github.com/vacanza/holidays/pull/4816)) and Azerbaijan ([#4946](https://github.com/vacanza/holidays/pull/4946)) |
 
 **Other pull requests I've sent, with their live status:**
 
@@ -90,9 +92,9 @@
 
 | Project | What I contributed |
 |---|---|
-| [pdf-qa-bot](https://github.com/FireFistisDead/pdf-qa-bot/pull/178) | 9 merged, including streaming answers with a fallback if streaming fails |
-| [Eventra](https://github.com/SandeepVashishtha/Eventra/pull/2513) | 7 merged, including event filters that are saved in the page URL |
-| [hybrid-recommender](https://github.com/leonagoel/hybrid-recommender/pull/402) | 2 merged, including an evaluation loop that measures real per-user personalization |
+| [pdf-qa-bot](https://github.com/FireFistisDead/pdf-qa-bot/pull/178) | Added streaming answers, with a fallback if streaming fails |
+| [Eventra](https://github.com/SandeepVashishtha/Eventra/pull/2513) | Added event filters that are saved in the page URL |
+| [hybrid-recommender](https://github.com/leonagoel/hybrid-recommender/pull/402) | Reworked the evaluation loop to measure real per-user personalization |
 
 </details>
 

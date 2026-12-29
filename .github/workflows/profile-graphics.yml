@@ -2,7 +2,7 @@ name: Profile graphics
 
 on:
   schedule:
-    - cron: "30 20 * * *" # daily, 2:00 am India time
+    - cron: "30 2,8,14,20 * * *" # every 6 hours, starting at 2:00 am India time
   workflow_dispatch:
   push:
     branches:
@@ -17,6 +17,11 @@ jobs:
     timeout-minutes: 10
 
     steps:
+      - name: Get the scripts
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
       - name: Draw the snake
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
@@ -35,6 +40,11 @@ jobs:
         run: |
           cp profile-3d-contrib/profile-season-animate.svg dist/contributions-3d.svg
           cp profile-3d-contrib/profile-night-rainbow.svg dist/contributions-3d-dark.svg
+
+      - name: Draw the open source card
+        run: python3 .github/scripts/open_source_card.py "$GITHUB_REPOSITORY_OWNER" dist/open-source.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Draw the stats card
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
