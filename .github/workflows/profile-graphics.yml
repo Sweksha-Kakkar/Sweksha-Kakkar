@@ -27,19 +27,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#F2643A&color_dots=#EBEDF0,#D9C8FF,#B18CFF,#E05AA5,#C2257A
-            dist/snake-dark.svg?color_snake=#FFD166&color_dots=#1C2030,#4A2BA8,#7C4DFF,#D12A86,#FF8AC0
-
-      - name: Draw the 3D graph
-        uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-
-      - name: Collect the images
-        run: |
-          cp profile-3d-contrib/profile-season-animate.svg dist/contributions-3d.svg
-          cp profile-3d-contrib/profile-night-rainbow.svg dist/contributions-3d-dark.svg
+            dist/snake.svg?color_snake=#24292F&color_dots=#EBEDF0,#C9CED4,#8C959F,#57606A,#24292F
+            dist/snake-dark.svg?color_snake=#FFFFFF&color_dots=#161B22,#30363D,#6E7681,#B1BAC4,#F0F6FC
 
       - name: Draw the open source card
         run: python3 .github/scripts/open_source_card.py "$GITHUB_REPOSITORY_OWNER" dist/open-source.svg
@@ -50,7 +39,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&hide_rank=true&bg_color=30,5B2BE0,C2257A&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFD166
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&hide_rank=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&icon_color=FFFFFF
           path: dist/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           core_version: "2.3.1"
@@ -60,7 +49,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&hide=jupyter%20notebook&bg_color=30,C2257A,C8481F&title_color=FFFFFF&text_color=FFFFFF
+          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&hide=jupyter%20notebook&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9
           path: dist/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           core_version: "2.3.1"

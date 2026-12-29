@@ -22,7 +22,7 @@ query($search: String!, $after: String) {
 }
 """
 LATEST = 5
-MAX_TITLE = 62
+MAX_TITLE = 72
 
 
 def fetch_merged(username):
@@ -68,12 +68,12 @@ def draw(total, projects):
         y = 72 + i * 40
         day = datetime.fromisoformat(pull["mergedAt"].replace("Z", "+00:00"))
         rows.append(
-            f'<circle cx="262" cy="{y - 5}" r="4" fill="#FFD166"/>'
-            f'<text x="278" y="{y}" font-size="14" font-weight="700">'
+            f'<circle cx="262" cy="{y - 5}" r="3" fill="#8B949E"/>'
+            f'<text x="278" y="{y}" font-size="14" font-weight="600">'
             f'{escape(pull["repository"]["nameWithOwner"])}</text>'
-            f'<text x="820" y="{y}" font-size="12" text-anchor="end" opacity=".85">'
+            f'<text x="820" y="{y}" font-size="12" text-anchor="end" fill="#8B949E">'
             f"{day.day} {day:%b %Y}</text>"
-            f'<text x="278" y="{y + 17}" font-size="13" opacity=".9">'
+            f'<text x="278" y="{y + 17}" font-size="13" fill="#C9D1D9">'
             f'{escape(shorten(pull["title"], MAX_TITLE))}</text>'
         )
     height = 72 + min(len(projects), LATEST) * 40
@@ -81,16 +81,15 @@ def draw(total, projects):
     label = f"{total} pull requests merged in {len(projects)} projects"
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="846" height="{height}" viewBox="0 0 846 {height}" role="img" aria-label="{label}" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" fill="#FFFFFF">
 <title>{label}</title>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B2BE0"/><stop offset=".6" stop-color="#C2257A"/><stop offset="1" stop-color="#C8481F"/></linearGradient></defs>
-<rect width="846" height="{height}" rx="12" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="845" height="{height - 1}" rx="8" fill="#0D1117" stroke="#30363D"/>
 <g text-anchor="middle">
-<text x="118" y="{middle - 32}" font-size="46" font-weight="800">{total}</text>
-<text x="118" y="{middle - 10}" font-size="14">pull requests merged</text>
-<text x="118" y="{middle + 52}" font-size="46" font-weight="800">{len(projects)}</text>
-<text x="118" y="{middle + 74}" font-size="14">projects</text>
+<text x="118" y="{middle - 32}" font-size="46" font-weight="700">{total}</text>
+<text x="118" y="{middle - 10}" font-size="14" fill="#8B949E">pull requests merged</text>
+<text x="118" y="{middle + 52}" font-size="46" font-weight="700">{len(projects)}</text>
+<text x="118" y="{middle + 74}" font-size="14" fill="#8B949E">projects</text>
 </g>
-<line x1="232" y1="28" x2="232" y2="{height - 28}" stroke="#FFFFFF" stroke-opacity=".35"/>
-<text x="258" y="38" font-size="15" font-weight="700" fill="#FFD166">Latest merged work</text>
+<line x1="232" y1="28" x2="232" y2="{height - 28}" stroke="#30363D"/>
+<text x="258" y="38" font-size="15" font-weight="600">Latest merged work</text>
 {"".join(rows)}
 </svg>
 """
