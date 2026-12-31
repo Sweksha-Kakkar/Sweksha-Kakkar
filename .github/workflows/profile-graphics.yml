@@ -30,6 +30,11 @@ jobs:
             dist/snake.svg?color_snake=#24292F&color_dots=#EBEDF0,#C9CED4,#8C959F,#57606A,#24292F
             dist/snake-dark.svg?color_snake=#FFFFFF&color_dots=#161B22,#30363D,#6E7681,#B1BAC4,#F0F6FC
 
+      - name: Draw the live cards
+        run: python3 .github/scripts/live_cards.py "$GITHUB_REPOSITORY_OWNER" dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Draw the open source card
         run: python3 .github/scripts/open_source_card.py "$GITHUB_REPOSITORY_OWNER" dist/open-source.svg
         env:
