@@ -287,7 +287,7 @@ def draw_year(theme, year, current, longest, today):
     tiles = [
         (f"{total:,}", "contributions"), (year["totalPullRequestContributions"], "pull requests"),
         (year["totalCommitContributions"], "commits"), (year["totalIssueContributions"], "issues opened"),
-        (current, "current streak, days"), (longest, "longest streak, days"),
+        (current, "days, current streak"), (longest, "days, longest streak"),
     ]
     body = []
     for i, (value, name) in enumerate(tiles):
